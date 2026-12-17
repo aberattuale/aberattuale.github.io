@@ -46,6 +46,13 @@
   .gstars { color:#f4b400; letter-spacing:.05em; }
   .gbig { font-size:1.4rem; }
   .gbig a { color:inherit; text-decoration:none; }
+  .sello { display:inline-flex; flex-direction:column; align-items:center; justify-content:center; width:7.5rem; height:7.5rem; border-radius:50%; background:var(--orange); color:#fff; font-weight:700; margin-bottom:.8rem; box-shadow:0 0 0 5px var(--cream), 0 0 0 8px var(--orange); }
+  .sello .n { font-size:3rem; line-height:1; font-family:Georgia, serif; }
+  .sello span:last-child { font-size:.85rem; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(12rem,1fr)); background:var(--navy); color:#fff; text-align:center; }
+  .stats div { padding:1.2rem 1rem; border-right:1px solid rgba(255,255,255,.15); }
+  .stats strong { display:block; font-size:2rem; color:var(--orange); }
+  .stats span { color:var(--cream); }
   .btn.wa { background:#1f9d55; }
   .btn.alt { background:transparent; border:2px solid #fff; }
   section { max-width:60rem; margin:0 auto; padding:2.5rem 1rem; }
@@ -73,17 +80,24 @@
 </head>
 <body>
 <header>
+  <div class="sello"><span class="n">30</span><span>años en Luján</span></div>
   <h1>ATTUALE</h1>
   <p>Aberturas de nuestro tiempo · Luján, capital de la Fe, Buenos Aires</p>
 </header>
 
 <div class="hero">
-  <h2>Te atienden los dueños. Te asesoran de verdad.</h2>
+  <h2>30 años en Luján. Te atienden los dueños.</h2>
   <p>Desde hace 30 años, en el corazón de Luján, la ciudad de la Basílica, abrimos puertas y ventanas para las casas de Luján. Te ayudamos a elegir la abertura justa para tu casa, con precio justo para la calidad. Presupuesto y entrega sin cargo en la zona. Aceptamos tarjeta.</p>
   <p><a class="gbadge" href="https://maps.google.com/?cid=7385737574209934560"><span class="gstars">★★★★☆</span> <strong>4,3</strong> en Google · 74 opiniones</a></p>
   <a class="btn wa" href="https://wa.me/5491122766230?text=Hola%20Attuale%2C%20quiero%20hacer%20una%20consulta">Escribinos por WhatsApp</a>
   <a class="btn" href="tel:+542323426854">Llamar 02323-426854</a>
   <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Aberturas+Attuale+Av.+Pellegrini+1198+Luj%C3%A1n">Cómo llegar</a>
+</div>
+
+<div class="stats">
+  <div><strong>30 años</strong><span>de trayectoria en Luján centro</span></div>
+  <div><strong>4,3 ★</strong><span>74 opiniones en Google</span></div>
+  <div><strong>Sin cargo</strong><span>presupuesto y entrega en la zona</span></div>
 </div>
 
 <figure class="frente">
